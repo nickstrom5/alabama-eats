@@ -2,7 +2,7 @@
 <html lang="en" data-base="/alabama-eats">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-J573UUBghhXuiG2VNzUGVRtTUxRAIfGSR2ZydOKfRb8='; style-src 'sha256-RjzjvbdSoENKFzp48qgD8aH5evh4EaitFaCQwvUAi3A='; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-FVooZVznT4M4Az935urLsbwu1M8Adoy+GEBq0IdQ09U='; style-src 'sha256-RjzjvbdSoENKFzp48qgD8aH5evh4EaitFaCQwvUAi3A='; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Search Alabama Restaurants: Barbecue, Oysters &amp; More</title>
 <meta name="description" content="Look up 10,274 Alabama restaurants by name, town, county, street or dish, and map 51 hand-checked places from barbecue to oysters, with addresses and websites.">
@@ -304,7 +304,7 @@
   </section>
   <p id="ex-loading" hidden>Loading the restaurant list…</p>
   <noscript><p>The search needs JavaScript. The guides work without it: <a href="/alabama-eats/alabama-white-sauce-barbecue.html">white sauce &amp; barbecue</a>, <a href="/alabama-eats/alabama-meat-and-three-restaurants.html">meat-and-threes</a>, <a href="/alabama-eats/alabama-gulf-oysters.html">gulf oysters &amp; seafood</a>, <a href="/alabama-eats/alabama-catfish-restaurants.html">catfish houses</a>, <a href="/alabama-eats/alabama-greek-diners-hot-dogs.html">greek diners &amp; hot dogs</a>, <a href="/alabama-eats/alabama-restaurant-inspections.html">checking an inspection score</a>.</p></noscript>
-  <div id="ex-app" hidden data-ver="3e985bc7e9c7">
+  <div id="ex-app" hidden data-ver="032e8ae48972">
     <div class="ex-controls">
       <div class="ex-guides" role="group" aria-label="Guides"><button type="button" data-g="bbq" aria-pressed="false">White sauce &amp; barbecue</button><button type="button" data-g="meat3" aria-pressed="false">Meat-and-threes</button><button type="button" data-g="oysters" aria-pressed="false">Gulf oysters &amp; seafood</button><button type="button" data-g="catfish" aria-pressed="false">Catfish houses</button><button type="button" data-g="greek" aria-pressed="false">Greek diners &amp; hot dogs</button><button type="button" data-g="honors" aria-pressed="false">MICHELIN &amp; James Beard</button><button type="button" data-g="oldest" aria-pressed="false">Oldest</button><button type="button" data-g="scores" aria-pressed="false">Inspection scores</button><button type="button" data-g="all" aria-pressed="false">All restaurants</button><button type="button" data-g="saved" aria-pressed="false">Saved</button></div>
       <div class="ex-row1">
@@ -643,7 +643,7 @@
     const list = ins ? SCORE_LIST[ins[2]] : null;
     if (ins && list) {
       return section("Health inspections", kv("Latest score (official)", `${ins[0]} of 100 · ${fmtDate(ins[1])}`) + kv("Published by", list[0])
-        + `<p class="ex-fine">The county's own score for its latest scored inspection, on Alabama's 100-point scale (85 and up is satisfactory; lower scores bring a follow-up inspection). It's the county's number, not a grade, and an older score may not reflect the place today.</p>`
+        + `<p class="ex-fine">The county's own score for the latest scored inspection in our copy of its list${(META.through || {})[ins[2]] ? `, which runs through ${esc(fmtDate(META.through[ins[2]]))}` : ""}, on Alabama's 100-point scale (85 and up is satisfactory; lower scores bring a follow-up inspection). It's the county's number, not a grade, and an older score may not reflect the place today.</p>`
         + `<p><a href="${list[1]}" rel="noopener" target="_blank">The county's score list</a></p>`);
     }
     const home = p.county === "Jefferson County" || p.county === "Montgomery County";
@@ -932,7 +932,7 @@
     if (PAGE_VER && typeof d.ver !== "string") throw new Error("core.json from before versioning");
     DV = typeof d.ver === "string" ? d.ver : "";
     GENERATED = d.generated; CAL = d.calibration || {}; SOURCES = d.srcs || []; DETAIL_FILES = d.dfiles || [];
-    META = { permits: d.permits_updated };
+    META = { permits: d.permits_updated, through: d.ins_through };
     const n = d.n, towns = new Map(), C = { ...d.cols };
     for (const [k, pairs] of Object.entries(d.sparse || {})) {   // mostly-empty columns arrive as [[index, value], ...]
       const col = new Array(n).fill(null);

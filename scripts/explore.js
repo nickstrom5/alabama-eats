@@ -304,7 +304,7 @@
     const list = ins ? SCORE_LIST[ins[2]] : null;
     if (ins && list) {
       return section("Health inspections", kv("Latest score (official)", `${ins[0]} of 100 · ${fmtDate(ins[1])}`) + kv("Published by", list[0])
-        + `<p class="ex-fine">The county's own score for its latest scored inspection, on Alabama's 100-point scale (85 and up is satisfactory; lower scores bring a follow-up inspection). It's the county's number, not a grade, and an older score may not reflect the place today.</p>`
+        + `<p class="ex-fine">The county's own score for the latest scored inspection in our copy of its list${(META.through || {})[ins[2]] ? `, which runs through ${esc(fmtDate(META.through[ins[2]]))}` : ""}, on Alabama's 100-point scale (85 and up is satisfactory; lower scores bring a follow-up inspection). It's the county's number, not a grade, and an older score may not reflect the place today.</p>`
         + `<p><a href="${list[1]}" rel="noopener" target="_blank">The county's score list</a></p>`);
     }
     const home = p.county === "Jefferson County" || p.county === "Montgomery County";
@@ -593,7 +593,7 @@
     if (PAGE_VER && typeof d.ver !== "string") throw new Error("core.json from before versioning");
     DV = typeof d.ver === "string" ? d.ver : "";
     GENERATED = d.generated; CAL = d.calibration || {}; SOURCES = d.srcs || []; DETAIL_FILES = d.dfiles || [];
-    META = { permits: d.permits_updated };
+    META = { permits: d.permits_updated, through: d.ins_through };
     const n = d.n, towns = new Map(), C = { ...d.cols };
     for (const [k, pairs] of Object.entries(d.sparse || {})) {   // mostly-empty columns arrive as [[index, value], ...]
       const col = new Array(n).fill(null);

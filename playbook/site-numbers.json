@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-19",
+ "generated": "2026-12-29",
  "domain": "https://nickstrom5.github.io/alabama-eats",
  "restaurants": 10274,
  "places_incl_hidden": 10797,
@@ -77,16 +77,16 @@
    "gzip": 15853
   },
   "data/core.json": {
-   "raw": 780039,
-   "gzip": 173474
+   "raw": 831475,
+   "gzip": 177621
   },
   "data/detail-autauga-county.json": {
    "raw": 4115,
-   "gzip": 1269
+   "gzip": 1268
   },
   "data/detail-baldwin-county.json": {
    "raw": 42299,
-   "gzip": 10871
+   "gzip": 10870
   },
   "data/detail-barbour-county.json": {
    "raw": 2585,
@@ -98,11 +98,11 @@
   },
   "data/detail-blount-county.json": {
    "raw": 3794,
-   "gzip": 1215
+   "gzip": 1214
   },
   "data/detail-bullock-county.json": {
    "raw": 459,
-   "gzip": 246
+   "gzip": 245
   },
   "data/detail-butler-county.json": {
    "raw": 2264,
@@ -110,7 +110,7 @@
   },
   "data/detail-calhoun-county.json": {
    "raw": 14674,
-   "gzip": 3954
+   "gzip": 3953
   },
   "data/detail-chambers-county.json": {
    "raw": 3618,
@@ -118,15 +118,15 @@
   },
   "data/detail-cherokee-county.json": {
    "raw": 2030,
-   "gzip": 701
+   "gzip": 700
   },
   "data/detail-chilton-county.json": {
    "raw": 3601,
-   "gzip": 1091
+   "gzip": 1090
   },
   "data/detail-choctaw-county.json": {
    "raw": 871,
-   "gzip": 443
+   "gzip": 442
   },
   "data/detail-clarke-county.json": {
    "raw": 2913,
@@ -134,19 +134,19 @@
   },
   "data/detail-clay-county.json": {
    "raw": 607,
-   "gzip": 295
+   "gzip": 294
   },
   "data/detail-cleburne-county.json": {
    "raw": 978,
-   "gzip": 409
+   "gzip": 410
   },
   "data/detail-coffee-county.json": {
    "raw": 6265,
-   "gzip": 1828
+   "gzip": 1827
   },
   "data/detail-colbert-county.json": {
    "raw": 5981,
-   "gzip": 1699
+   "gzip": 1698
   },
   "data/detail-conecuh-county.json": {
    "raw": 1059,
@@ -158,11 +158,11 @@
   },
   "data/detail-covington-county.json": {
    "raw": 4201,
-   "gzip": 1326
+   "gzip": 1328
   },
   "data/detail-crenshaw-county.json": {
    "raw": 1101,
-   "gzip": 418
+   "gzip": 417
   },
   "data/detail-cullman-county.json": {
    "raw": 10284,
@@ -174,7 +174,7 @@
   },
   "data/detail-dallas-county.json": {
    "raw": 2471,
-   "gzip": 806
+   "gzip": 805
   },
   "data/detail-dekalb-county.json": {
    "raw": 6541,
@@ -182,23 +182,23 @@
   },
   "data/detail-elmore-county.json": {
    "raw": 11904,
-   "gzip": 3247
+   "gzip": 3245
   },
   "data/detail-escambia-county.json": {
    "raw": 4371,
-   "gzip": 1252
+   "gzip": 1251
   },
   "data/detail-etowah-county.json": {
    "raw": 11995,
-   "gzip": 3202
+   "gzip": 3200
   },
   "data/detail-fayette-county.json": {
    "raw": 1147,
-   "gzip": 427
+   "gzip": 426
   },
   "data/detail-franklin-county.json": {
    "raw": 2791,
-   "gzip": 866
+   "gzip": 865
   },
   "data/detail-geneva-county.json": {
    "raw": 1757,
@@ -206,7 +206,7 @@
   },
   "data/detail-greene-county.json": {
    "raw": 139,
-   "gzip": 116
+   "gzip": 117
   },
   "data/detail-hale-county.json": {
    "raw": 857,
@@ -222,11 +222,11 @@
   },
   "data/detail-jackson-county.json": {
    "raw": 4473,
-   "gzip": 1353
+   "gzip": 1352
   },
   "data/detail-jefferson-county.json": {
-   "raw": 288280,
-   "gzip": 40861
+   "raw": 345267,
+   "gzip": 47764
   },
   "data/detail-lamar-county.json": {
    "raw": 676,
@@ -238,11 +238,11 @@
   },
   "data/detail-lawrence-county.json": {
    "raw": 2307,
-   "gzip": 714
+   "gzip": 713
   },
   "data/detail-lee-county.json": {
    "raw": 23554,
-   "gzip": 6126
+   "gzip": 6124
   },
   "data/detail-limestone-county.json": {
    "raw": 8463,
@@ -258,39 +258,39 @@
   },
   "data/detail-madison-county.json": {
    "raw": 61018,
-   "gzip": 14794
+   "gzip": 14793
   },
   "data/detail-marengo-county.json": {
    "raw": 1938,
-   "gzip": 687
+   "gzip": 686
   },
   "data/detail-marion-county.json": {
    "raw": 2551,
-   "gzip": 775
+   "gzip": 774
   },
   "data/detail-marshall-county.json": {
    "raw": 12785,
-   "gzip": 3276
+   "gzip": 3275
   },
   "data/detail-mobile-county.json": {
    "raw": 52009,
-   "gzip": 12527
+   "gzip": 12525
   },
   "data/detail-monroe-county.json": {
    "raw": 1726,
    "gzip": 587
   },
   "data/detail-montgomery-county.json": {
-   "raw": 94073,
-   "gzip": 9582
+   "raw": 114878,
+   "gzip": 12127
   },
   "data/detail-morgan-county.json": {
    "raw": 14294,
-   "gzip": 3754
+   "gzip": 3752
   },
   "data/detail-perry-county.json": {
    "raw": 347,
-   "gzip": 171
+   "gzip": 170
   },
   "data/detail-pickens-county.json": {
    "raw": 817,
@@ -298,23 +298,23 @@
   },
   "data/detail-pike-county.json": {
    "raw": 4661,
-   "gzip": 1398
+   "gzip": 1397
   },
   "data/detail-randolph-county.json": {
    "raw": 1696,
-   "gzip": 613
+   "gzip": 612
   },
   "data/detail-russell-county.json": {
    "raw": 6668,
-   "gzip": 1831
+   "gzip": 1832
   },
   "data/detail-shelby-county.json": {
    "raw": 26668,
-   "gzip": 6762
+   "gzip": 6760
   },
   "data/detail-st-clair-county.json": {
    "raw": 9270,
-   "gzip": 2558
+   "gzip": 2557
   },
   "data/detail-sumter-county.json": {
    "raw": 751,
@@ -322,11 +322,11 @@
   },
   "data/detail-talladega-county.json": {
    "raw": 7546,
-   "gzip": 2184
+   "gzip": 2183
   },
   "data/detail-tallapoosa-county.json": {
    "raw": 4491,
-   "gzip": 1420
+   "gzip": 1421
   },
   "data/detail-tuscaloosa-county.json": {
    "raw": 27017,
@@ -334,11 +334,11 @@
   },
   "data/detail-walker-county.json": {
    "raw": 6507,
-   "gzip": 1730
+   "gzip": 1729
   },
   "data/detail-washington-county.json": {
    "raw": 651,
-   "gzip": 292
+   "gzip": 291
   },
   "data/detail-wilcox-county.json": {
    "raw": 572,
@@ -350,7 +350,7 @@
   },
   "data/ids.json": {
    "raw": 133590,
-   "gzip": 77647
+   "gzip": 77646
   }
  }
 }
